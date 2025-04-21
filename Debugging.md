@@ -9,4 +9,3 @@ TODO these are just notes
 
 ts.debug.EnableTargetingDebugging REPLACED WITH p.Vigil.Selection.Debug , p.Vigil.Filter.Debug , 
 
-cone won't display hit color properly coz box
