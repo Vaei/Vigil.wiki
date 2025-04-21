@@ -14,4 +14,4 @@ Browse this Wiki using the sidebar to learn how to make use of Vigil.
 ## Minimum Engine Version
 
 > [!Important]
-> Supports UE5.3+
+> Supports UE5.4+
