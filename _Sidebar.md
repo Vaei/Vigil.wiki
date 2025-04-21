@@ -7,7 +7,6 @@
 * [How to Use](https://github.com/Vaei/Vigil/wiki/How-to-Use)
 
 ## Technical
-* [Performance](https://github.com/Vaei/Vigil/wiki/Performance)
 * [Debugging](https://github.com/Vaei/Vigil/wiki/Debugging)
 
 ## Setup Guides
