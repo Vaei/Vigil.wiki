@@ -9,3 +9,6 @@ TODO these are just notes
 
 ts.debug.EnableTargetingDebugging REPLACED WITH p.Vigil.Selection.Debug , p.Vigil.Filter.Debug , 
 
+visual logger
+
+rewind debugger
