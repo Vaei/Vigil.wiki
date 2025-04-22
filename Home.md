@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Gameplay Focus System**
 > <br>Robust Data-Driven Asynchronous Focus Targeting
-> <br>With optional Net-Prediction
+> <br>With Optional Net-Prediction
 
 Browse this Wiki using the sidebar to learn how to make use of Vigil.
 
