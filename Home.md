@@ -1,7 +1,9 @@
 # Overview <img align="right" width=128, height=128 src="https://github.com/Vaei/Vigil/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
-> Gameplay Focusing System with optional Net Prediction!
+> **Gameplay Focus System**
+> <br>Robust Data-Driven Asynchronous Focus Targeting
+> <br>With optional Net-Prediction
 
 Browse this Wiki using the sidebar to learn how to make use of Vigil.
 
