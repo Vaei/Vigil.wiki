@@ -15,5 +15,9 @@
 * [Filtering](https://github.com/Vaei/Vigil/wiki/Filtering)
 * [Sorting](https://github.com/Vaei/Vigil/wiki/Sorting)
 
+## Vigil Guides
+* [Net Sync](https://github.com/Vaei/Vigil/wiki/Net-Sync)
+* [Pause Resume](https://github.com/Vaei/Vigil/wiki/Pause-Resume)
+
 ## Technical
 * [Debugging](https://github.com/Vaei/Vigil/wiki/Debugging)
