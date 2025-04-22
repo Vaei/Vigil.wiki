@@ -13,6 +13,7 @@
 * [Setup Third Person Template](https://github.com/Vaei/Vigil/wiki/Setup-Third-Person-Template)
 
 ## Focus Guides
+* [Focus Channels](https://github.com/Vaei/Vigil/wiki/Focus-Channels)
 * [Selection](https://github.com/Vaei/Vigil/wiki/Selection)
 * [Filtering](https://github.com/Vaei/Vigil/wiki/Filtering)
 * [Sorting](https://github.com/Vaei/Vigil/wiki/Sorting)
