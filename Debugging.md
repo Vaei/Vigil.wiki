@@ -11,4 +11,4 @@ ts.debug.EnableTargetingDebugging REPLACED WITH p.Vigil.Selection.Debug , p.Vigi
 
 visual logger
 
-rewind debugger (animation insights plugin)
+
