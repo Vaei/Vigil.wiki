@@ -15,3 +15,7 @@ Browse this Wiki using the sidebar to learn how to make use of Vigil.
 
 > [!Important]
 > Supports UE5.4+
+
+## Structure
+
+![flow](https://github.com/user-attachments/assets/11359841-a2c2-48a5-9a7a-545373fddd07)
