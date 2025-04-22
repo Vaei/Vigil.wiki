@@ -21,3 +21,4 @@
 
 ## Technical
 * [Debugging](https://github.com/Vaei/Vigil/wiki/Debugging)
+* [Performance](https://github.com/Vaei/Vigil/wiki/Performance)
