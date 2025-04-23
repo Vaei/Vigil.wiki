@@ -19,6 +19,7 @@
 ## Vigil Guides
 * [Net Sync](https://github.com/Vaei/Vigil/wiki/Net-Sync)
 * [Pause Resume](https://github.com/Vaei/Vigil/wiki/Pause-Resume)
+* [User Interface](https://github.com/Vaei/Vigil/wiki/User-Interface)
 * [Vigil without GAS](https://github.com/Vaei/Vigil/wiki/Vigil-without-GAS)
 
 ## Technical
