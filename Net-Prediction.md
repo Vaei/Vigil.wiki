@@ -24,6 +24,8 @@ This should be handled, but how it is handled depends on your implementation.
 
 ## C++
 
+Intended to be called from a Gameplay Ability:
+
 ```cpp
 const FOnVigilNetSyncCompleted Delegate = FOnVigilNetSyncCompleted::CreateWeakLambda(this,
 	[this]
