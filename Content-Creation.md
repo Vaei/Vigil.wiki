@@ -18,10 +18,10 @@ Create a Data Asset
 
 Add the tasks: `Vigil Target Selection`, `Vigil Filter (LOS)`, and `Vigil Sort (Angle)`
 
-![UnrealEditor_2025-04-23_12-14-35](https://github.com/user-attachments/assets/ef551388-8759-4ebd-86ef-5a73ac21827f)
-
 > [!CAUTION]
 > The order is vitally important
+
+![UnrealEditor_2025-04-23_12-14-35](https://github.com/user-attachments/assets/ef551388-8759-4ebd-86ef-5a73ac21827f)
 
 ## VigilFilter_PawnRelationship
 
