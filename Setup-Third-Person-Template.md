@@ -1,7 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/Vigil/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
-> [Watch the Video](https://studio.youtube.com/video/ri1tA5_zHdI/edit)
+> [Watch the Video](https://youtu.be/ri1tA5_zHdI)
 > <br>There is no substitute for watching the video, but here's a recap...
 
 1. [Install Vigil](https://github.com/Vaei/Vigil/wiki/How-to-Use)
