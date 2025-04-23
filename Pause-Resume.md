@@ -2,7 +2,6 @@
 
 > [!IMPORTANT]
 > Pausing and Resuming Vigil is exceptionally simple
-> <br>You never really need to do this, but you might want to for performance
 > <br>This guide exists primarily so I can tell you:
 
 > [!CAUTION]
