@@ -18,17 +18,38 @@ You can draw Vigil results to the screen using `Vigil Draw Debug Results`
 
 # Debug Drawing
 
-Use `p.Vigil.Selection.Debug
+> [!TIP]
+> [You can see these in action here](https://youtu.be/ri1tA5_zHdI?t=1178)
+> <br>All Vigil commands are prefixed with `p.Vigil` so let auto-complete show you what is available
 
-TODO these are just notes
+`p.Vigil.Selection.Debug` draws the shape, by default a Cone, that shows the traces used to find our targets
 
-`Log LogVigil Verbose` / VeryVerbose
+`p.Vigil.Filter.Debug` draws the trace, by default a Line, that shows the traces used to filter our Line of Sight
 
-`p.Vigil.Debug.Draw`??
+`p.Vigil.Scan.Debug` simply prints the last number of targeting requests sent to the targeting subsystem to the top-left corner of the screen
 
+# Visual Logger
 
-ts.debug.EnableTargetingDebugging REPLACED WITH p.Vigil.Selection.Debug , p.Vigil.Filter.Debug , 
+> [!IMPORTANT]
+> Visual Logger is a powerful tool that allows us to rewind events over a timeline
+> <br>Both server and client information is displayed on separate tracks in the Visual Logger
+> <br>Visual Logger is the best way of detecting discrepancy between Server and Client
+> <br>Any prediction issues you are encountering with Vigil should be diagnosed this way
 
-visual logger
+To print Vigil data to the Visual Logger, run this very familiar yet different node `Vigil Add Visual Logger Results` from your Event `OnVigilTargetsReady`
 
+![UnrealEditor_2025-04-23_13-09-03](https://github.com/user-attachments/assets/0f3e24ae-eb52-41b5-8c76-e7ef4aed91ef)
 
+Open the Visual Logger:
+
+![image](https://github.com/user-attachments/assets/b8f32bb6-0761-4ac2-bfb5-b6e41131d914)
+
+Play-In-Editor and hit the `Start` button. Ensure the `Vigil [VV]` option is enabled or you won't see the results.
+
+![image](https://github.com/user-attachments/assets/fcbd4ceb-c26a-4fbb-9e69-8b38647f06ab)
+
+And now, simply play, focus on things. Notice the Visual Logger tracks filling with data. When you have enough data click `Stop`.
+
+Now you can scrub back and forth through the Visual Logger track to see what Vigil did and when, for both the client and server.
+
+![image](https://github.com/user-attachments/assets/bac6825e-385a-4e47-80c5-113f5affb6dd)
