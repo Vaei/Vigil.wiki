@@ -4,9 +4,11 @@
 > Filtering is the Second Phase of Vigil's Targeting
 > <br>This processes the results of the Selection to determine if we want to get rid of them
 
-Vigil includes a LOS (Line-of-Sight) filter. There are many options to customize. Experiment with the options and read the tooltips to learn more about them.
+Vigil includes a LOS (Line-of-Sight) filter. If we don't have LOS, we remove the option so that it is not available as a focus target for Vigil.
 
-To build different filters, preview the included `VigilFilter_PawnRelationship` Blueprint.
+There are many options to customize. Experiment with the options and read the tooltips to learn more about them.
+
+To build different filters, preview the included `VigilFilter_PawnRelationship` Blueprint, or subclass it to create your own Pawn vs. Pawn filter. [Watch the video to learn how.](https://youtu.be/ri1tA5_zHdI?t=879)
 
 > [!TIP]
 > You can edit data assets during PIE to see your changes in realtime
