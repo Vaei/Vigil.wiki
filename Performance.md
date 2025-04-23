@@ -5,7 +5,7 @@
 
 If Vigil needs to be optimized, you can override `UVigilComponent::GetMaxVigilScanRate()` to throttle the rate that it updates at.
 
-> [!CAUTION]
+> [!WARNING]
 > If you need optimization desperately enough to throttle Vigil then you probably should override in C++ not BP
 
 > [!NOTE]
