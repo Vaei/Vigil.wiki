@@ -18,7 +18,7 @@ Based on limited testing, this workflow has 100% accurate results under ideal ne
 
 Under non-ideal networking conditions or potential edge cases, having the server and client disagree on the focus target is entirely possible.
 
-This should be handled, but how it is handled depends on your implementation. It isn't uncommon for abilities to activate differently depending on character movement data, and this could be handled in much the same way.
+This should be handled, but how it is handled depends on your implementation.
 
 # Example Workflow
 
