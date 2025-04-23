@@ -20,8 +20,6 @@ Under non-ideal networking conditions or potential edge cases, having the server
 
 This should be handled, but how it is handled depends on your implementation.
 
-For example, with an interaction system that uses the predicted focus target, the interaction system itself could handle a mismatch. Either way at some point you are going to want the client to send it's current Focus Target as event data, so the server can compare it's own result with the client's, and reject the ability activation during `ShouldAbilityRespondToEvent()`, or potentially by ending the ability if there is a mismatch post-Activation.
-
 # Example Workflow
 
 Here is an example of a gameplay ability that prints the net predicted focus result, you can use this same workflow:
