@@ -7,7 +7,7 @@
 * [How to Use](https://github.com/Vaei/Vigil/wiki/How-to-Use)
 
 ## Setup Guides
-* [Setup Third Person Template](https://github.com/Vaei/Vigil/wiki/Setup-Third-Person-Template)
+* [Setup Guide](https://github.com/Vaei/Vigil/wiki/Setup-Guide)
 * [Focus Channels](https://github.com/Vaei/Vigil/wiki/Focus-Channels)
 * [Content Creation](https://github.com/Vaei/Vigil/wiki/Content-Creation)
 
