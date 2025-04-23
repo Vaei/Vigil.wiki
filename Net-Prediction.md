@@ -12,6 +12,16 @@
 > [!NOTE]
 > A prediction key can be regenerated -- and on the frame where that occurs -- the ability and therefore Vigil will be in sync
 
+# Considerations
+
+Based on limited testing, this workflow has 100% accurate results under ideal networking conditions -- albeit, with very high latency of ~300ms.
+
+Under non-ideal networking conditions or potential edge cases, having the server and client disagree on the focus target is entirely possible.
+
+This should be handled, but how it is handled depends on your implementation.
+
+For example, with an interaction system that uses the predicted focus target, the interaction system itself could handle a mismatch. Either way at some point you are going to want the client to send it's current Focus Target as event data, so the server can compare it's own result with the client's, and reject the ability activation during `ShouldAbilityRespondToEvent()`, or potentially by ending the ability if there is a mismatch post-Activation.
+
 # Example Workflow
 
 Here is an example of a gameplay ability that prints the net predicted focus result, you can use this same workflow:
