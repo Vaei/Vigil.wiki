@@ -22,8 +22,6 @@ This should be handled, but how it is handled depends on your implementation.
 
 # Example Workflow
 
-Here is an example of a gameplay ability that prints the net predicted focus result, you can use this same workflow:
-
 ## C++
 
 ```cpp
@@ -40,6 +38,8 @@ if (!VigilComponent->RequestVigilNetSync(this, Delegate, EVigilNetSyncType::Only
 ```
 
 ## BP
+
+Here is an example of a gameplay ability that prints the net predicted focus result, you can use this same workflow:
 
 > [!TIP]
 > Expand the node to change the sync type
