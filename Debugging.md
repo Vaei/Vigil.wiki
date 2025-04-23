@@ -52,4 +52,4 @@ And now, simply play, focus on things. Notice the Visual Logger tracks filling w
 
 Now you can scrub back and forth through the Visual Logger track to see what Vigil did and when, for both the client and server.
 
-![image](https://github.com/user-attachments/assets/bac6825e-385a-4e47-80c5-113f5affb6dd)
+![image](https://github.com/user-attachments/assets/f7e8b65e-8fd6-4728-a84e-9661220f5819)
