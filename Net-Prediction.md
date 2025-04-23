@@ -9,10 +9,32 @@
 > <br>This is not a constraint with Vigil, but rather the Gameplay Ability System
 > <br>A prediction key is only valid on the frame where the ability is activated
 
-> [!TIP]
+> [!NOTE]
 > A prediction key can be regenerated -- and on the frame where that occurs -- the ability and therefore Vigil will be in sync
 
+# Example Workflow
+
 Here is an example of a gameplay ability that prints the net predicted focus result, you can use this same workflow:
+
+## C++
+
+```cpp
+const FOnVigilNetSyncCompleted Delegate = FOnVigilNetSyncCompleted::CreateWeakLambda(this,
+	[this]
+	{
+		// DoStuffPostVigilSync();
+	});
+
+if (!VigilComponent->RequestVigilNetSync(this, Delegate, EVigilNetSyncType::OnlyServerWait))
+{
+	// EndAbilityOrSomething();
+}
+```
+
+## BP
+
+> [!TIP]
+> Expand the node to change the sync type
 
 ![image](https://github.com/user-attachments/assets/9fe76f49-9a54-4042-a493-c16aea1b44be)
 
