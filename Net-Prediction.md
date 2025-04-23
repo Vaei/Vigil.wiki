@@ -1,0 +1,23 @@
+# <img align="right" width=128, height=128 src="https://github.com/Vaei/Vigil/blob/main/Resources/Icon128.png">
+
+> [!IMPORTANT]
+> Learn how to build Net Predicted Abilities with Net Predicted Focus Targets!
+> <br>Requires Vigil Version >=1.1.0
+
+> [!NOTE]
+> Vigil is not guaranteed to be in sync between server and client beyond the initial activation of the scan ability
+> <br>This is not a constraint with Vigil, but rather the Gameplay Ability System
+> <br>A prediction key is only valid on the frame where the ability is activated
+
+> [!TIP]
+> A prediction key can be regenerated -- and on the frame where that occurs -- the ability and therefore Vigil will be in sync
+
+Here is an example of a gameplay ability that prints the net predicted focus result, you can use this same workflow:
+
+![image](https://github.com/user-attachments/assets/9fe76f49-9a54-4042-a493-c16aea1b44be)
+
+> [!CAUTION]
+> This workflow is largely untested
+> <br>Please provide feedback!!
+> <br>Either `@vaei` on [Unreal Source Discord](https://discord.com/invite/unrealsource) in the `#ue5-general` channel
+> <br>Or [create an Issue](https://github.com/Vaei/Vigil/issues) -- even if there is no issue and you simply want to report that it works well
